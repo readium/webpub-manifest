@@ -14,10 +14,10 @@
           "items": {
             "$ref": "link.schema.json"
           }
-        },
-        "additionalProperties": {
-          "$ref": "subcollection.schema.json"
         }
+      },
+      "additionalProperties": {
+        "$ref": "subcollection.schema.json"
       },
       "required": [
         "metadata",
